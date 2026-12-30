@@ -2,7 +2,9 @@
 
 A responsive agency website with services, portfolio, pricing, blog, and inquiry flows.
 
-[Live demo](https://lezikhin04-creator.github.io/lookscout-agency/)
+[**Live demo**](https://lezikhin04-creator.github.io/lookscout-agency/) · [Portfolio](https://lezikhin04-creator.github.io/ai-portfolio/)
+
+[![Lookscout Agency](docs/preview.jpg)](https://lezikhin04-creator.github.io/lookscout-agency/)
 
 ## Features
 
